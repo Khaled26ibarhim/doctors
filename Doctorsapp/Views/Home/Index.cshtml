@@ -1,0 +1,14 @@
+﻿@model IEnumerable<Doctor>
+
+<h1>Book Appointment</h1>
+<div class="doctor-cards">
+    @foreach (var doctor in Model)
+    {
+        <div class="card">
+            <img src="@doctor.ImageUrl" alt="@doctor.Name" />
+            <h3>@doctor.Name</h3>
+            <p>Specialization: @doctor.Specialization</p>
+            <button>Book Appointment</button>
+        </div>
+    }
+</div>
